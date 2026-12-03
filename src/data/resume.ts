@@ -1,7 +1,7 @@
 export const resume = {
   name: 'Cianna Boayue',
   roleLine: 'Software Engineer · Product Designer',
-  contact: ['boayuecianna@gmail.com', '315-418-9615', 'linkedin.com/in/cianna-boayue'],
+  contact: ['boayuecianna@gmail.com', 'linkedin.com/in/cianna-boayue'],
   experience: [
     {
       title: 'Software Engineer, ERP Account Receivables',
